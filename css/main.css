@@ -428,7 +428,7 @@ body:not(.dark-theme) .contact-box{
 
 .navbar__menu a.active{
 
-    color:var(--primary);
+    color:#38bdf8;
 
     font-weight:700;
 }
@@ -534,6 +534,10 @@ body:not(.dark-theme) .footer{
         height:250px;
     }
 }
+
+/* =========================
+   CARD HOVER EFFECTS
+========================= */
 
 body:not(.dark-theme) .skill-card:hover{
     background:#bfdbfe !important;
