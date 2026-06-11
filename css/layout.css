@@ -1,0 +1,309 @@
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    backdrop-filter:blur(15px);
+
+    background:
+    rgba(255,255,255,.85);
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.05);
+}
+
+.dark-theme .header{
+
+    background:
+    rgba(15,23,42,.85);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 0;
+}
+
+.navbar__logo{
+    font-size:32px;
+    font-weight:700;
+    color:var(--text);
+    letter-spacing:.5px;
+}
+
+.navbar__menu{
+
+    display:flex;
+
+    gap:35px;
+
+    list-style:none;
+}
+
+.navbar__menu a{
+
+    text-decoration:none;
+
+    color:var(--text);
+
+    font-weight:500;
+
+    position:relative;
+}
+
+.navbar__menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    border-radius:10px;
+
+    background:
+    linear-gradient(
+    90deg,
+    #2563eb,
+    #7c3aed
+    );
+
+    transition:.3s;
+}
+
+.navbar__menu a:hover::after{
+
+    width:100%;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding-top:120px;
+}
+
+.hero__container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:80px;
+}
+
+.hero__content{
+
+    flex:1;
+}
+
+.hero__image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats-grid{
+    display:grid;
+    margin-bottom:80px;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-grid{
+    display:grid;
+    margin-bottom:80px;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:30px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-box{
+
+    width:100%;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+    margin-top:0;
+    text-align:center;
+    padding:30px 0;
+}
+
+/* =========================
+   RESPONSIVE 992px
+========================= */
+
+@media(max-width:992px){
+
+    .hero__container{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        gap:50px;
+    }
+
+    .hero__buttons{
+
+        display:flex;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:15px;
+    }
+
+    .hero__image{
+
+        margin-top:20px;
+    }
+}
+
+/* =========================
+   RESPONSIVE 768px
+========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+    }
+
+    .navbar__menu{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:15px;
+    }
+
+    .hero{
+
+        padding-top:180px;
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .skills-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .stats-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+}
+
+/* =========================
+   RESPONSIVE 480px
+========================= */
+
+@media(max-width:480px){
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .hero__buttons{
+
+        flex-direction:column;
+    }
+
+    .navbar__logo{
+
+        font-size:24px;
+    }
+}
+
